@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<title>NOAA Weather</title>
+<link rel="stylesheet" href="style.css">
+<script src="locations.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<main id="display" aria-label="NOAA weather forecast">
+  <header><span id="location">Binghamton, NY</span><button id="open-favorites" aria-label="Open favorites" title="Favorites (Enter)">⋯</button></header>
+  <section id="forecast" aria-live="polite" hidden>
+    <h1 id="period"></h1>
+    <div class="image-frame"><img id="weather-image" alt="" hidden><span id="image-placeholder" hidden aria-hidden="true">—</span></div>
+    <div id="temperature"></div>
+    <div id="condition"></div>
+  </section>
+  <section id="message" role="status"><h1>Loading forecast…</h1><p>Connecting to NOAA</p></section>
+  <section id="favorites" hidden aria-label="Favorite locations"><h1>Favorites</h1><div id="favorite-list"></div><p class="hint">← → Move · Select · Esc Back</p></section>
+  <footer id="footer"><div class="navigation"><button id="previous" aria-label="Previous forecast">‹</button><div id="position" aria-label="Forecast position"></div><button id="next" aria-label="Next forecast">›</button></div><div id="source">NOAA / National Weather Service</div><div id="freshness"></div></footer>
+</main>
+</body>
+</html>
